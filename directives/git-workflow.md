@@ -16,7 +16,7 @@ These rules apply to all Git work in this repository. A human exception applies 
 
 ## Commits
 
-- Always make individual commits for each notable bit of work, or change.
+- Make a separate commit for each notable piece of work or change as it is completed, rather than one large commit at the end. Each commit should cover one coherent change that can be understood, reviewed, and reverted on its own.
 - Follow the repository's established commit message naming convention. Check meaningful recent commits; do not treat a generic bootstrap message such as `Initial commit` as a convention.
 - If no convention is established, start each subject with a capitalized, descriptive prefix and a colon, then describe the specific change with appropriate capitalization and enough detail to understand it. Examples:
   - `Add: Fade-in CSS animation to hero block`
